@@ -5,6 +5,8 @@ An out-of-office reply that tells the truth: away until Monday, and
 out of enthusiasm until further notice. No "I will respond promptly",
 no fake urgency -- just the honest version.
 
+No fake urgency and no promise to reply promptly: the joke is that the reply is the truth.
+
 Writes the reply to entry.txt in the output directory, taken from
 MAKEFUN_OUTPUT_DIR (default /output) or from the first argument.
 """
